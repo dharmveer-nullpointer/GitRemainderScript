@@ -43,3 +43,29 @@ Wait 10 minutes and you should get the popup.
 
 Press `Ctrl+C` to stop it after testing.
 
+## Run it in the background
+
+We do not want the terminal to stay open. Use the same script above and launch it with `nohup` from the shortcut.
+
+## Add the keyboard shortcut
+
+Go to:
+
+- Menu → Preferences → Keyboard → Shortcuts → Custom Shortcuts
+- Click **Add custom shortcut**
+
+Set:
+
+- **Name:** Git Reminder
+- **Command:** `nohup ~/git-reminder.sh >/dev/null 2>&1 &`
+- **Shortcut:** `Ctrl + Alt + G`
+
+## Use it
+
+Now whenever you start coding, press:
+
+```bash
+Ctrl + Alt + G
+```
+
+The script runs in the background and reminds you to push every 10 minutes.
